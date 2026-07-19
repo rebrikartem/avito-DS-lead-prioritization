@@ -1,0 +1,9 @@
+data/*.csv
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+validation_production_*.json
+oof_production_*.csv
+submission_reproduced.csv
+artifacts/
+.DS_Store
